@@ -1,0 +1,266 @@
+.container {
+  max-width: 800px;
+  width: 100%;
+  margin: 0 auto;
+  background: #131313;
+  border: 2px solid #242424;
+  border-radius: 20px;
+  padding: 40px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+h1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #888;
+  font-size: 1em;
+}
+
+.options-section {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.option-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.option-label {
+  font-weight: 600;
+  font-size: 0.95em;
+  color: #ccc;
+}
+
+.slider-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+input[type="range"] {
+  flex: 1;
+  height: 8px;
+  background: #242424;
+  border-radius: 5px;
+  outline: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  background: #ffffff;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  background: #ffffff;
+  border-radius: 50%;
+  cursor: pointer;
+  border: none;
+}
+
+.length-value {
+  min-width: 50px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 1.2em;
+  background: #242424;
+  padding: 8px 15px;
+  border-radius: 8px;
+}
+
+.checkboxes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.count-selector {
+  display: flex;
+  gap: 10px;
+}
+
+.count-btn {
+  flex: 1;
+  padding: 12px;
+  background: #242424;
+  color: white;
+  border: 2px solid #242424;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: 600;
+}
+
+.count-btn.active {
+  background: #404040;
+  border-color: #606060;
+}
+
+.count-btn:hover {
+  background: #2a2a2a;
+}
+
+.generate-btn {
+  width: 100%;
+  padding: 18px;
+  background: #242424;
+  color: white;
+  border: 2px solid #242424;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: 700;
+  font-size: 1.1em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.generate-btn:hover {
+  background: #2a2a2a;
+  border-color: #404040;
+}
+
+.passwords-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.password-card {
+  background: #0a0a0a;
+  border: 2px solid #242424;
+  border-radius: 12px;
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.password-card:hover {
+  border-color: #404040;
+  transform: translateY(-2px);
+}
+
+.password-text {
+  font-family: 'Monaco', 'Menlo', monospace;
+  font-size: 1.1em;
+  font-weight: 600;
+  word-break: break-all;
+  flex: 1;
+}
+
+.password-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.strength-badge {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.85em;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.strength-weak {
+  background: rgba(239, 68, 68, 0.2);
+  color: #ef4444;
+}
+
+.strength-fair {
+  background: rgba(251, 191, 36, 0.2);
+  color: #fbbf24;
+}
+
+.strength-good {
+  background: rgba(34, 197, 94, 0.2);
+  color: #22c55e;
+}
+
+.strength-strong {
+  background: rgba(16, 185, 129, 0.2);
+  color: #10b981;
+}
+
+.copy-icon {
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.password-card:hover .copy-icon {
+  opacity: 1;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #666;
+}
+
+.empty-state svg {
+  margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 30px 20px;
+  }
+
+  h1 {
+    font-size: 1.6em;
+  }
+
+  .checkboxes {
+    grid-template-columns: 1fr;
+  }
+
+  .password-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .password-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
